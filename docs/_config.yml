@@ -1,0 +1,11 @@
+title: Discographies
+description: An archive and directory of abandoned discographies
+markdown: kramdown
+theme: minima
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default
