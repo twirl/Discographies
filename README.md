@@ -10,4 +10,8 @@ Artist pages organize recordings by composer and work. You can look up recording
 
 ## Sources and reuse
 
-Each discography credits its original compiler and carries the source’s reuse terms. Check the notice on the artist’s page before reusing its material.
+My own work on this site is released under [CC0 1.0](LICENSE).
+
+The original discographies belong to their creators or other rights holders. I credit the sources and preserve this material for research, relying on fair use where it applies.
+
+I try to reach the original compilers when I can. I haven’t been able to verify reuse permissions for every source. If you hold rights in material on this site, [please get in touch](https://github.com/twirl/Discographies/issues) with the page and the material you’re concerned about so I can look into it.

@@ -24,3 +24,11 @@ Links marked ↗ open the corresponding discography in [Youngrok Lee’s compani
 - [János Starker](https://youngrokleesmusicpages.github.io/discographies/J%C3%A1nos%20Starker/) <span role="img" aria-label="external link">↗</span>
 - [Jacques Thibaud](https://youngrokleesmusicpages.github.io/discographies/Jacques%20Thibaud/) <span role="img" aria-label="external link">↗</span>
 - [Helmut Walcha](https://youngrokleesmusicpages.github.io/discographies/Helmut%20Walcha/) <span role="img" aria-label="external link">↗</span>
+
+## Sources and reuse
+
+My own work on this site is released under [CC0 1.0](https://github.com/twirl/Discographies/blob/main/LICENSE).
+
+The original discographies belong to their creators or other rights holders. I credit the sources and preserve this material for research, relying on fair use where it applies.
+
+I try to reach the original compilers when I can. I haven’t been able to verify reuse permissions for every source. If you hold rights in material on this site, [please get in touch](https://github.com/twirl/Discographies/issues) with the page and the material you’re concerned about so I can look into it.
