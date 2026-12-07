@@ -68,7 +68,16 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 
 Maintained external discographies and selected print references.
 
-[C](#known-c) · [D](#known-d) · [F](#known-f) · [G](#known-g) · [H](#known-h) · [K](#known-k) · [M](#known-m) · [R](#known-r)
+[A](#known-a) · [B](#known-b) · [C](#known-c) · [D](#known-d) · [F](#known-f) · [G](#known-g) · [H](#known-h) · [I](#known-i) · [J](#known-j) · [K](#known-k) · [M](#known-m) · [N](#known-n) · [P](#known-p) · [R](#known-r) · [S](#known-s) · [W](#known-w)
+
+### A {#known-a}
+
+- **Peter Anders** — **Print source** · Ferdinand Kösters, [*Peter Anders: Biographie eines Tenors*](https://link.springer.com/book/10.1007/978-3-476-03588-2)
+- Claudio Arrau — [ArrauHouse](https://arrauhouse.org/content/disc_completediscography.htm)
+
+### B {#known-b}
+
+- **John Barbirolli** — **Print source** · David L. Jones, [*Sir John Barbirolli: A Career on Record with Discography*](https://elgarsociety.org/wp-content/uploads/2022/03/ESJ-Aug-2020-final-for-web.pdf#page=14)
 
 ### C {#known-c}
 
@@ -80,32 +89,67 @@ Maintained external discographies and selected print references.
 
 ### F {#known-f}
 
+- Christian Ferras — [Discophage](https://discophage.com/discographies/christian-ferras-1933-1982-a-chronological-cd-discography/)
+- Yakov Flier — [Classical Pianists](https://classical-pianists.net/viii/yakov-flier/recordings/)
 - **Ferenc Fricsay** — **Print source** · John Hunt’s discography, revised by Björn Westberg, in [*Ferenc Fricsay: Recovering a Legacy*](https://kansalliskirjasto.finna.fi/Record/fikka.1509219)
 
 ### G {#known-g}
 
 - Emil Gilels — [Pianist Discography](https://pianistdiscography.com/discography/pianist.php?PIANIST=19)
+- **Nikolai Golovanov** — **Print source** · Conductor discography in [*Николай Голованов и его время*](https://ngolovanov.ru/wp-content/uploads/2018/03/MZ-2018-02-block-p.83.pdf#page=1)
 - Friedrich Gulda — [Classical Pianists](https://classical-pianists.net/x/friedrich-gulda/recordings/)
 
 ### H {#known-h}
 
 - Clara Haskil — [Clara Haskil Archives](https://db.clara-haskil.ch/recordings-database.php)
+- Josef Hofmann — [Classical Pianists](https://classical-pianists.net/vii-b/josef-hofmann/chronology/)
+
+### I {#known-i}
+
+- Konstantin Igumnov — [Pianist Discography](https://www.pianistdiscography.com/discography/pianist.php?PIANIST=317)
+
+### J {#known-j}
+
+- Eugen Jochum — [Rob Kruijt’s discography](https://www.robkruijt.net/ejochum/ejochumn.htm)
 
 ### K {#known-k}
 
 - Julius Katchen — [Pianist Discography](https://www.pianistdiscography.com/discography/pianist.php?PIANIST=24)
 - **Sviatoslav Knushevitsky** — **Print source** · Tatiana Gaidamovich, [*Святослав Кнушевицкий*](https://www.mosconsv.ru/ru/publication/123036), discography from p. 91
+- Kirill Kondrashin — [Kondrashin Archives](https://kondrashinarchives.blog.fc2.com/blog-entry-23.html)
 
 ### M {#known-m}
 
 - Willem Mengelberg — [Willem Mengelberg Society](https://www.willemmengelberg.nl/sites/default/files/Discography%20of%20Willem%20Mengelberg%20ver.%20011002.pdf#page=1)
 - Arturo Benedetti Michelangeli — [Pianist Discography](https://pianistdiscography.com/discography/pianist.php?PIANIST=31)
 - **Dimitri Mitropoulos** — **Print source** · Stathis Arfanis, [*The Complete Discography of Dimitri Mitropoulos*](https://books.google.com/books/about/The_Complete_Discography_of_Dimitri_Mitr.html?id=BZOfAAAAMAAJ&output=html_text)
+- **Pierre Monteux** — **Print source** · Discography in John Canarina’s [*Pierre Monteux, Maître*](https://search.worldcat.org/title/50851738)
+
+### N {#known-n}
+
+- Guiomar Novaes — [Classical Pianists](https://classical-pianists.net/viii/guiomar-novaes/chronology/)
+
+### P {#known-p}
+
+- Vladimir de Pachmann — [Nigel Nettheim’s discography and rollography](https://nettheim.com/pachmann/discography/)
 
 ### R {#known-r}
 
 - **Fritz Reiner** — **Print source** · Arthur J. Helmbrecht Jr., [*Fritz Reiner: The Comprehensive Discography*](https://findingaids.library.columbia.edu/pdf/cul-4079910.pdf#page=19)
 - Sviatoslav Richter — [Sviatoslav Richter memorial website](https://www.sviatoslavrichter.ru/discography.php)
+- **Artur Rodziński** — **Print source** · John Hunt’s discography in [*The Great Dictators*](https://obnb.uk/a00022920-john-hunt)
+
+### S {#known-s}
+
+- **Hermann Scherchen** — **Print source** · René Trémine with Myriam Scherchen, [*Hermann Scherchen: A Discography*](https://www.deutsche-biographie.de/sfz111696.html)
+- **Carl Schuricht** — **Print source** · John Hunt’s discography in [*More 20th Century Conductors*](https://www.worldofbooks.com/products/more-20th-century-conductors-7-discographies-eugen-jochum-ferenc-fricsay-carl-sc-book-john-hunt-9780951026878)
+- **Leopold Stokowski** — **Print source** · John Hunt, [*Leopold Stokowski Discography & Concert Register*](https://www.classical.net/music/recs/reviews/maestrno/book01.php)
+- **Josef Stránský** — **Print source** · New York Philharmonic sessions in James H. North’s [*New York Philharmonic: The Authorized Recordings, 1917–2005*](https://iucat.iu.edu/iuc/6559349)
+- **Joseph Szigeti** — **Print source** · David Hall’s discography in Peggy Dufour’s [*Tribute to Szigeti*](https://real-phd.mtak.hu/2240/1/Juhasz-MolnarBoglarka.pdf#page=26)
+
+### W {#known-w}
+
+- Bruno Walter — [The Bruno Walter Discography](https://www.bwdiscography.com/)
 
 ## Sources and reuse
 
