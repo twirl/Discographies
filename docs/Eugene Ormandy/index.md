@@ -2,7 +2,9 @@
 
 Compiled by Kenji Yokota from his collection, with information from Michael H. Gray. Frederick P. Williams compiled the 1923–1930 discography in 1985.
 
-The original English index survives on [Xdomain](https://web.archive.org/web/20240620052819/http://ormandy.html.xdomain.jp/ormandy_disk_e.html) and [GeoCities Japan](https://web.archive.org/web/20181106092711/http://www.geocities.jp/ormandy/ormandy_disk_e.html). The earlier GeoCities.com edition is available through [Restorativland](https://geocities.restorativland.org/Tokyo/1471/ormandy_disk_e.html) and [OoCities](https://www.oocities.org/Tokyo/1471/ormandy_disk_e.html).
+**Sources**
+
+This edition follows Yokota’s [English discography index, archived on 20 June 2024](https://web.archive.org/web/20240620052819/http://ormandy.html.xdomain.jp/ormandy_disk_e.html). The Orchestral and violinist sections use the 2024 Xdomain captures. The other six sections use [GeoCities Japan captures from November 2018](https://web.archive.org/web/20181106092711/http://www.geocities.jp/ormandy/ormandy_disk_e.html). The earlier GeoCities.com edition also survives at [Restorativland](https://geocities.restorativland.org/Tokyo/1471/ormandy_disk_e.html) and [OoCities](https://www.oocities.org/Tokyo/1471/ormandy_disk_e.html).
 
 Yokota's [Ormandy page](https://web.archive.org/web/20210621095540/http://ormandy.html.xdomain.jp/ormandy_e.html) dates the discography to 24 December 2004. See also the [Japanese discography index](https://web.archive.org/web/20210621090453/http://ormandy.html.xdomain.jp/ormandy_disk.html).
 
@@ -17,9 +19,11 @@ Original catalog sections
 - <a id="source-minnea"></a>[Ormandy in Minneapolis](https://web.archive.org/web/20181107053253/http://www.geocities.jp/ormandy/minnea.html)
 - <a id="source-violinist"></a>[Ormandy as a violinist](https://web.archive.org/web/20240620063812/http://ormandy.html.xdomain.jp/violinist.html)
 
-Copyright © 1996–2008 Kenji Yokota, as stated on [his home page](https://web.archive.org/web/20240620043952/http://ormandy.html.xdomain.jp/index.html).
+**Rights and reuse**
 
-If you wrote or contributed to the original discography and would like to get in touch, please contact [Sergey Konstantinov](https://github.com/twirl) through [the archive's GitHub issue tracker](https://github.com/twirl/Discographies/issues).
+Copyright © 1996–2008 Kenji Yokota, as stated on [his home page](https://web.archive.org/web/20240620043952/http://ormandy.html.xdomain.jp/index.html). The project’s CC0 dedication applies only to its own contributions.
+
+I haven’t been able to verify reuse permissions for all of the source material. I preserve it here for research, relying on fair use where it applies. If you contributed to the discography or hold rights in any material on this page, please contact [Sergey Konstantinov](https://github.com/twirl) through [the archive’s GitHub issue tracker](https://github.com/twirl/Discographies/issues). Please point me to the material you’re concerned about so I can look into it.
 
 Yokota's recording codes are [M] for mono, [S] for stereo and [D] for digital. The label codes are (C) for CBS, (R) for RCA, (E) for EMI and (POA) for the Philadelphia Orchestra Association. Dates generally use year/month/day. In the choral listings, “Mormon” means the Mormon Tabernacle Choir.
 
