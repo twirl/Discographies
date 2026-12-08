@@ -14,7 +14,6 @@ Targets for recovering, updating, or assembling discographies. Wayback links are
 - **Clemens Krauss** — [Wayback capture, 2006](https://web.archive.org/web/20061208200133/http://krauss.main.jp/)
 - **Heinrich Neuhaus** — Check for later additions to the [legacy discography](https://www.neuhaus.it/english/h_neuhaus_discography.htm).
 - **Sviatoslav Richter** — Recover Paul Geffen’s Trovar site and check Ateş Tanın’s later file against the old DOREMI version. [Trovar](http://trovar.com/str/) · [Scriabin capture, 2014](https://web.archive.org/web/20140428044352/http://trovar.com/str/discs/scri.html) · [*Recorded Richter*](http://www.doremi.com/Recorded%20Richter.html) · [Tanın’s file index](https://at-sr-eg.wixsite.com/recorded-pianists)
-- **Daniil Shafran** — Update [Shin Kinoshita’s discography](https://classicus.jp/shafran/articles/discography.html), last revised in 2003.
 
 ## Assemble discographies
 
