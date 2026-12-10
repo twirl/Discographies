@@ -22,6 +22,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### C {#letter-c}
 
 - [Robert Casadesus](https://youngrokleesmusicpages.github.io/discographies/Robert%20Casadesus/) <span role="img" aria-label="external link">↗</span>
+- [Fernando Corena](https://youngrokleesmusicpages.github.io/discographies/Fernando%20Corena/) <span role="img" aria-label="external link">↗</span>
 
 ### F {#letter-f}
 
