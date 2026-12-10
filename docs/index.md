@@ -37,6 +37,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### K {#letter-k}
 
 - [Julius Katchen](https://youngrokleesmusicpages.github.io/discographies/Julius%20Katchen/) <span role="img" aria-label="external link">↗</span>
+- [Erich Kleiber](Erich%20Kleiber/) — **Preserved here**
 - [Lili Kraus](https://youngrokleesmusicpages.github.io/discographies/Lili%20Kraus/) <span role="img" aria-label="external link">↗</span>
 
 ### M {#letter-m}

@@ -14,7 +14,6 @@ Targets for recovering, updating, or assembling discographies. Wayback links are
 - **Bronisław Huberman** — Recover Patrick Harris’s old site. [Wayback capture, 2011](https://web.archive.org/web/20110717110745/http://www.huberman.info/)
 - **Georg Ludwig Jochum** — Check captures of the [old Japanese discography](http://daphne.fc2web.com/gljochum-dis.htm).
 - **Oswald Kabasta** — Trace the archived discography. [Archive reference](https://de-academic.com/dic.nsf/dewiki/1061376/1421308)
-- **Erich Kleiber** — Recover Toru Hirasawa’s discography. [By composer](https://web.archive.org/web/20200216082036/http://www.thrsw.com:80/ekdisc/) · [By label](https://web.archive.org/web/20200727162256/http://www.thrsw.com:80/ekdisc2/)
 - **Clemens Krauss** — [Wayback capture, 2006](https://web.archive.org/web/20061208200133/http://krauss.main.jp/)
 - **Dimitri Mitropoulos** — [Online discography, last updated 2014](http://patachonf.free.fr/musique/mitropoulos/discographie.php)
 - **Benno Moiseiwitsch** — Check [Farhan Malik’s discography](https://www.dasdc.net/uploads/default/original/2X/f/fa1e0bb465c005cb3b2d9575d775d96a551f195e.pdf#page=1) against later issues.
