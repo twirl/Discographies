@@ -72,7 +72,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 
 Maintained external discographies and selected print references.
 
-[A](#known-a) · [B](#known-b) · [C](#known-c) · [D](#known-d) · [F](#known-f) · [G](#known-g) · [H](#known-h) · [I](#known-i) · [J](#known-j) · [K](#known-k) · [M](#known-m) · [N](#known-n) · [P](#known-p) · [R](#known-r) · [S](#known-s) · [W](#known-w)
+[A](#known-a) · [B](#known-b) · [C](#known-c) · [D](#known-d) · [F](#known-f) · [G](#known-g) · [H](#known-h) · [I](#known-i) · [J](#known-j) · [K](#known-k) · [M](#known-m) · [N](#known-n) · [P](#known-p) · [R](#known-r) · [S](#known-s) · [T](#known-t) · [W](#known-w)
 
 ### A {#known-a}
 
@@ -101,16 +101,19 @@ Maintained external discographies and selected print references.
 
 - Emil Gilels — [Pianist Discography](https://pianistdiscography.com/discography/pianist.php?PIANIST=19)
 - **Nikolai Golovanov** — **Print source** · Conductor discography in [*Николай Голованов и его время*](https://ngolovanov.ru/wp-content/uploads/2018/03/MZ-2018-02-block-p.83.pdf#page=1)
+- Glenn Gould — [Classical Pianists](https://classical-pianists.net/x/glenn-gould/recordings/) · **Print source** · Nancy Canning, [*A Glenn Gould Catalog*](https://www.bloomsbury.com/uk/glenn-gould-catalog-9780313274121/)
 - Friedrich Gulda — [Classical Pianists](https://classical-pianists.net/x/friedrich-gulda/recordings/)
 
 ### H {#known-h}
 
 - Clara Haskil — [Clara Haskil Archives](https://db.clara-haskil.ch/recordings-database.php)
+- Myra Hess — [Classical Pianists recording and concert chronology](https://classical-pianists.net/vii-b/myra-hess/chronology/)
 - Josef Hofmann — [Classical Pianists](https://classical-pianists.net/vii-b/josef-hofmann/chronology/)
 
 ### I {#known-i}
 
 - Konstantin Igumnov — [Pianist Discography](https://www.pianistdiscography.com/discography/pianist.php?PIANIST=317)
+- I Musici — [I Musici’s official discography](https://www.imusici.info/discography.php)
 
 ### J {#known-j}
 
@@ -139,6 +142,7 @@ Maintained external discographies and selected print references.
 
 ### R {#known-r}
 
+- Günther Ramin — [Bach Cantatas Website, vocal recordings](https://www.bach-cantatas.com/Performers/Ramin.htm) · [instrumental recordings](https://www.bach-cantatas.com/NVP/Ramin-G.htm)
 - **Fritz Reiner** — **Print source** · Arthur J. Helmbrecht Jr., [*Fritz Reiner: The Comprehensive Discography*](https://findingaids.library.columbia.edu/pdf/cul-4079910.pdf#page=19)
 - Sviatoslav Richter — [Sviatoslav Richter memorial website](https://www.sviatoslavrichter.ru/discography.php)
 - **Artur Rodziński** — **Print source** · John Hunt’s discography in [*The Great Dictators*](https://obnb.uk/a00022920-john-hunt)
@@ -147,13 +151,19 @@ Maintained external discographies and selected print references.
 
 - **Hermann Scherchen** — **Print source** · René Trémine with Myriam Scherchen, [*Hermann Scherchen: A Discography*](https://www.deutsche-biographie.de/sfz111696.html)
 - **Carl Schuricht** — **Print source** · John Hunt’s discography in [*More 20th Century Conductors*](https://www.worldofbooks.com/products/more-20th-century-conductors-7-discographies-eugen-jochum-ferenc-fricsay-carl-sc-book-john-hunt-9780951026878)
+- **Solomon (Cutner)** — **Print source** · Michael H. Gray, [*A Solomon Discography*](https://paperzz.com/doc/8609948/solomon-discography---association-for-recorded-sound-coll...), commercial sessions and releases
 - **Leopold Stokowski** — **Print source** · John Hunt, [*Leopold Stokowski Discography & Concert Register*](https://www.classical.net/music/recs/reviews/maestrno/book01.php)
 - **Josef Stránský** — **Print source** · New York Philharmonic sessions in James H. North’s [*New York Philharmonic: The Authorized Recordings, 1917–2005*](https://iucat.iu.edu/iuc/6559349)
 - **Joseph Szigeti** — **Print source** · David Hall’s discography in Peggy Dufour’s [*Tribute to Szigeti*](https://real-phd.mtak.hu/2240/1/Juhasz-MolnarBoglarka.pdf#page=26)
 
+### T {#known-t}
+
+- **Arturo Toscanini** — **Print source** · Discography in Mortimer H. Frank’s [*Arturo Toscanini: The NBC Years*](https://www.musicweb-international.com/classrev/2002/july02/Toscanini_Frank_book.htm), appendix 8
+
 ### W {#known-w}
 
 - Bruno Walter — [The Bruno Walter Discography](https://www.bwdiscography.com/)
+- **Felix Weingartner** — **Print source** · Christopher Dyment’s discography in [*Felix Weingartner: Recollections & Recordings*](https://books.google.com/books/about/Felix_Weingartner.html?id=9sbiAAAAMAAJ)
 
 ## Sources and reuse
 
