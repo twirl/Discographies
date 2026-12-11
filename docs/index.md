@@ -56,6 +56,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [Wolfgang Schneiderhan](https://youngrokleesmusicpages.github.io/discographies/Wolfgang%20Schneiderhan/) <span role="img" aria-label="external link">↗</span>
 - [György Sebök](https://youngrokleesmusicpages.github.io/discographies/Gy%C3%B6rgy%20Seb%C3%B6k/) <span role="img" aria-label="external link">↗</span>
 - [Irmgard Seefried](https://youngrokleesmusicpages.github.io/discographies/Irmgard%20Seefried/) <span role="img" aria-label="external link">↗</span>
+- [Tullio Serafin](https://youngrokleesmusicpages.github.io/discographies/Tullio%20Serafin/) <span role="img" aria-label="external link">↗</span>
 - [Rudolf Serkin](https://youngrokleesmusicpages.github.io/discographies/Rudolf%20Serkin/) <span role="img" aria-label="external link">↗</span>
 - [Daniil Shafran](Daniil%20Shafran/) — **Preserved here**
 - [Cesare Siepi](https://youngrokleesmusicpages.github.io/discographies/Cesare%20Siepi/) <span role="img" aria-label="external link">↗</span>
