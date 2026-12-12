@@ -12,7 +12,7 @@ The Internet Discographies Preservation Project keeps historical recording catal
 
 Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrokleesmusicpages.github.io/discographies/). See the [preservation plans](https://github.com/twirl/Discographies/blob/main/PLANS.md) for future work.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ### B {#letter-b}
 
@@ -46,6 +46,10 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [Johanna Martzy](https://youngrokleesmusicpages.github.io/discographies/Johanna%20Martzy/) <span role="img" aria-label="external link">↗</span>
 - [Camille Maurane](https://youngrokleesmusicpages.github.io/discographies/Camille%20Maurane/) <span role="img" aria-label="external link">↗</span>
 - [Nathan Milstein](https://youngrokleesmusicpages.github.io/discographies/Nathan%20Milstein/) <span role="img" aria-label="external link">↗</span>
+
+### N {#letter-n}
+
+- [Birgit Nilsson](https://youngrokleesmusicpages.github.io/discographies/Birgit%20Nilsson/) <span role="img" aria-label="external link">↗</span>
 
 ### O {#letter-o}
 
