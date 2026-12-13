@@ -46,6 +46,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [Johanna Martzy](https://youngrokleesmusicpages.github.io/discographies/Johanna%20Martzy/) <span role="img" aria-label="external link">↗</span>
 - [Camille Maurane](https://youngrokleesmusicpages.github.io/discographies/Camille%20Maurane/) <span role="img" aria-label="external link">↗</span>
 - [Nathan Milstein](https://youngrokleesmusicpages.github.io/discographies/Nathan%20Milstein/) <span role="img" aria-label="external link">↗</span>
+- [Erica Morini](https://youngrokleesmusicpages.github.io/discographies/Erica%20Morini/) <span role="img" aria-label="external link">↗</span>
 
 ### N {#letter-n}
 
