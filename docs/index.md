@@ -17,6 +17,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### B {#letter-b}
 
 - [Wilhelm Backhaus](https://youngrokleesmusicpages.github.io/discographies/Wilhelm%20Backhaus/) <span role="img" aria-label="external link">↗</span>
+- [Leo Borchard](Leo%20Borchard/) — **Preserved here**
 - [Budapest String Quartet](https://youngrokleesmusicpages.github.io/discographies/Budapest%20String%20Quartet/) <span role="img" aria-label="external link">↗</span>
 
 ### C {#letter-c}

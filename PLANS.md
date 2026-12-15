@@ -36,7 +36,7 @@ These need to be assembled and may require new research.
 
 - Barylli Quartet — Start with the Westminster LPs and compare separately recorded broadcasts, including the [Tokyo performances from 1957](https://www.universal-music.co.jp/p/tyge-60010/).
 - Thomas Beecham — Start with [the acoustic recordings](https://musicwebinternational.com/2026/04/thomas-beecham-conductor-the-complete-acoustics-pristine-audio/) and [Warner’s stereo compilation](https://www.warnerclassics.com/sites/default/files/2025-05/Sir%20Thomas%20Beecham.pdf#page=1), then reconcile the intervening studio sessions and broadcasts.
-- Leo Borchard — Combine the commercial sessions and surviving broadcasts. [Recording notes](https://www.musicweb-international.com/classrev/2004/May04/Borchard.htm)
+- Leo Borchard — Extend the [published discography](https://twirl.github.io/Discographies/Leo%20Borchard/) with original matrices for the Rautawaara sides and further film credits.
 - Adrian Boult — Start with the [Warner mono and stereo editions](https://www.warnerclassics.com/release/sir-adrian-boult-warner-classics-edition) and the [Decca editions](https://www.eloquenceclassics.com/releases-archive/sir-adrian-boult-the-decca-legacy-vol-1-british-music-16cd/). Verify BBC broadcasts separately.
 - Alexander Brailowsky — Assemble the commercial sessions and broadcasts.
 - Adolf Busch — Use Tully Potter’s [discography](https://www.cambridge.org/core/books/abs/adolf-busch/busch-on-record-a-complete-discography-with-commentary/3EC3F1ED184D01AEF1A0A407E6F1D453) for solo and duo sessions, then compare later archival releases. Cross-reference the Busch Quartet.
