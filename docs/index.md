@@ -12,7 +12,7 @@ The Internet Discographies Preservation Project keeps historical recording catal
 
 Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrokleesmusicpages.github.io/discographies/). See the [preservation plans](https://github.com/twirl/Discographies/blob/main/PLANS.md) for future work.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ### B {#letter-b}
 
@@ -36,6 +36,10 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 
 - [Walter Gieseking](https://youngrokleesmusicpages.github.io/discographies/Walter%20Gieseking/) <span role="img" aria-label="external link">↗</span>
 - [Friedrich Gulda](https://youngrokleesmusicpages.github.io/discographies/Friedrich%20Gulda/) <span role="img" aria-label="external link">↗</span>
+
+### H {#letter-h}
+
+- [Ernst Haefliger](https://youngrokleesmusicpages.github.io/discographies/Ernst%20Haefliger/) <span role="img" aria-label="external link">↗</span>
 
 ### K {#letter-k}
 
