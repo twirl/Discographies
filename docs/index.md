@@ -23,6 +23,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### C {#letter-c}
 
 - [Robert Casadesus](https://youngrokleesmusicpages.github.io/discographies/Robert%20Casadesus/) <span role="img" aria-label="external link">↗</span>
+- [Casals Trio](https://youngrokleesmusicpages.github.io/discographies/Casals%20Trio/) <span role="img" aria-label="external link">↗</span>
 - [André Cluytens](https://youngrokleesmusicpages.github.io/discographies/Andr%C3%A9%20Cluytens/) <span role="img" aria-label="external link">↗</span>
 - [Fernando Corena](https://youngrokleesmusicpages.github.io/discographies/Fernando%20Corena/) <span role="img" aria-label="external link">↗</span>
 - [Alfred Cortot](https://youngrokleesmusicpages.github.io/discographies/Alfred%20Cortot/) <span role="img" aria-label="external link">↗</span>
