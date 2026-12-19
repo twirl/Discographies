@@ -12,7 +12,7 @@ The Internet Discographies Preservation Project keeps historical recording catal
 
 Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrokleesmusicpages.github.io/discographies/). See the [preservation plans](https://github.com/twirl/Discographies/blob/main/PLANS.md) for future work.
 
-[B](#letter-b) · [C](#letter-c) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ### B {#letter-b}
 
@@ -27,6 +27,10 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [André Cluytens](https://youngrokleesmusicpages.github.io/discographies/Andr%C3%A9%20Cluytens/) <span role="img" aria-label="external link">↗</span>
 - [Fernando Corena](https://youngrokleesmusicpages.github.io/discographies/Fernando%20Corena/) <span role="img" aria-label="external link">↗</span>
 - [Alfred Cortot](https://youngrokleesmusicpages.github.io/discographies/Alfred%20Cortot/) <span role="img" aria-label="external link">↗</span>
+
+### D {#letter-d}
+
+- [Gioconda de Vito](https://youngrokleesmusicpages.github.io/discographies/Gioconda%20de%20Vito/) <span role="img" aria-label="external link">↗</span>
 
 ### F {#letter-f}
 
