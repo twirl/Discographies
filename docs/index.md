@@ -12,7 +12,7 @@ The Internet Discographies Preservation Project keeps historical recording catal
 
 Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrokleesmusicpages.github.io/discographies/). See the [preservation plans](https://github.com/twirl/Discographies/blob/main/PLANS.md) for future work.
 
-[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ### B {#letter-b}
 
@@ -52,6 +52,10 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [Julius Katchen](https://youngrokleesmusicpages.github.io/discographies/Julius%20Katchen/) <span role="img" aria-label="external link">↗</span>
 - [Erich Kleiber](Erich%20Kleiber/) — **Preserved here**
 - [Lili Kraus](https://youngrokleesmusicpages.github.io/discographies/Lili%20Kraus/) <span role="img" aria-label="external link">↗</span>
+
+### L {#letter-l}
+
+- [Dinu Lipatti](https://youngrokleesmusicpages.github.io/discographies/Dinu%20Lipatti/) <span role="img" aria-label="external link">↗</span>
 
 ### M {#letter-m}
 
