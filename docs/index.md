@@ -34,6 +34,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 
 ### F {#letter-f}
 
+- [Edwin Fischer](https://youngrokleesmusicpages.github.io/discographies/Edwin%20Fischer/) <span role="img" aria-label="external link">↗</span>
 - [Pierre Fournier](https://youngrokleesmusicpages.github.io/discographies/Pierre%20Fournier/) <span role="img" aria-label="external link">↗</span>
 - [Zino Francescatti](https://youngrokleesmusicpages.github.io/discographies/Zino%20Francescatti/) <span role="img" aria-label="external link">↗</span>
 - [Wilhelm Furtwängler](https://youngrokleesmusicpages.github.io/discographies/Wilhelm%20Furtw%C3%A4ngler/) <span role="img" aria-label="external link">↗</span>
