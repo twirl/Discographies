@@ -12,7 +12,7 @@ The Internet Discographies Preservation Project keeps historical recording catal
 
 Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrokleesmusicpages.github.io/discographies/). See the [preservation plans](https://github.com/twirl/Discographies/blob/main/PLANS.md) for future work.
 
-[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
+[B](#letter-b) · [C](#letter-c) · [D](#letter-d) · [F](#letter-f) · [G](#letter-g) · [H](#letter-h) · [J](#letter-j) · [K](#letter-k) · [L](#letter-l) · [M](#letter-m) · [N](#letter-n) · [O](#letter-o) · [S](#letter-s) · [T](#letter-t) · [W](#letter-w)
 
 ### B {#letter-b}
 
@@ -47,6 +47,10 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### H {#letter-h}
 
 - [Ernst Haefliger](https://youngrokleesmusicpages.github.io/discographies/Ernst%20Haefliger/) <span role="img" aria-label="external link">↗</span>
+
+### J {#letter-j}
+
+- [Antonio Janigro](https://youngrokleesmusicpages.github.io/discographies/Antonio%20Janigro/) <span role="img" aria-label="external link">↗</span>
 
 ### K {#letter-k}
 
@@ -157,6 +161,7 @@ Maintained external discographies and selected print references.
 
 ### J {#known-j}
 
+- Antonio Janigro — [Bach Cantatas Website, vocal works discography](https://bach-cantatas.com/Performers/Janigro.htm)
 - Eugen Jochum — [Rob Kruijt’s discography](https://www.robkruijt.net/ejochum/ejochumn.htm)
 
 ### K {#known-k}
