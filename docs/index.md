@@ -92,6 +92,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### T {#letter-t}
 
 - [Jacques Thibaud](https://youngrokleesmusicpages.github.io/discographies/Jacques%20Thibaud/) <span role="img" aria-label="external link">↗</span>
+- [Paul Tortelier](https://youngrokleesmusicpages.github.io/discographies/Paul%20Tortelier/) <span role="img" aria-label="external link">↗</span>
 
 ### W {#letter-w}
 
@@ -229,6 +230,7 @@ Maintained external discographies and selected print references.
 
 ### T {#known-t}
 
+- Paul Tortelier — [Discophage, partial EMI discography](https://discophage.com/paul-tortelier-the-great-emi-recordings-20-cds-emi-6-88627-2-2010/) · [Bach Cantatas Website, instrumental works discography](https://www.bach-cantatas.com/NVP/Tortelier-P.htm)
 - **Arturo Toscanini** — **Print source** · Discography in Mortimer H. Frank’s [*Arturo Toscanini: The NBC Years*](https://www.musicweb-international.com/classrev/2002/july02/Toscanini_Frank_book.htm), appendix 8
 
 ### V {#known-v}
