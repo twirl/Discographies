@@ -87,6 +87,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [Rudolf Serkin](https://youngrokleesmusicpages.github.io/discographies/Rudolf%20Serkin/) <span role="img" aria-label="external link">↗</span>
 - [Daniil Shafran](Daniil%20Shafran/) — **Preserved here**
 - [Cesare Siepi](https://youngrokleesmusicpages.github.io/discographies/Cesare%20Siepi/) <span role="img" aria-label="external link">↗</span>
+- [Smetana String Quartet](https://youngrokleesmusicpages.github.io/discographies/Smetana%20String%20Quartet/) <span role="img" aria-label="external link">↗</span>
 - [János Starker](https://youngrokleesmusicpages.github.io/discographies/J%C3%A1nos%20Starker/) <span role="img" aria-label="external link">↗</span>
 
 ### T {#letter-t}
@@ -222,6 +223,7 @@ Maintained external discographies and selected print references.
 - **Hermann Scherchen** — **Print source** · René Trémine with Myriam Scherchen, [*Hermann Scherchen: A Discography*](https://www.deutsche-biographie.de/sfz111696.html)
 - Artur Schnabel — [David Bloesch’s discography at the Schnabel Music Foundation](https://schnabelmusicfoundation.org/publication/artur-schnabel-a-discography/)
 - **Carl Schuricht** — **Print source** · John Hunt’s discography in [*More 20th Century Conductors*](https://www.worldofbooks.com/products/more-20th-century-conductors-7-discographies-eugen-jochum-ferenc-fricsay-carl-sc-book-john-hunt-9780951026878)
+- Smetana String Quartet — [Smetana Quartet, repertoire and recordings](https://www.smetanaquartet.com/en/records/repertoire/)
 - Vladimir Sofronitsky — [Classical Pianists](https://classical-pianists.net/viii/vladimir-sofronitsky/recordings/)
 - **Solomon (Cutner)** — **Print source** · Michael H. Gray, [*A Solomon Discography*](https://paperzz.com/doc/8609948/solomon-discography---association-for-recorded-sound-coll...), commercial sessions and releases
 - **Leopold Stokowski** — **Print source** · John Hunt, [*Leopold Stokowski Discography & Concert Register*](https://www.classical.net/music/recs/reviews/maestrno/book01.php)
