@@ -27,6 +27,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 - [André Cluytens](https://youngrokleesmusicpages.github.io/discographies/Andr%C3%A9%20Cluytens/) <span role="img" aria-label="external link">↗</span>
 - [Fernando Corena](https://youngrokleesmusicpages.github.io/discographies/Fernando%20Corena/) <span role="img" aria-label="external link">↗</span>
 - [Alfred Cortot](https://youngrokleesmusicpages.github.io/discographies/Alfred%20Cortot/) <span role="img" aria-label="external link">↗</span>
+- [Clifford Curzon](https://youngrokleesmusicpages.github.io/discographies/Clifford%20Curzon/) <span role="img" aria-label="external link">↗</span>
 
 ### D {#letter-d}
 
