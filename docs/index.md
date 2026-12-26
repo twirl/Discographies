@@ -48,6 +48,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### H {#letter-h}
 
 - [Ernst Haefliger](https://youngrokleesmusicpages.github.io/discographies/Ernst%20Haefliger/) <span role="img" aria-label="external link">↗</span>
+- [Hungarian String Quartet](https://youngrokleesmusicpages.github.io/discographies/Hungarian%20String%20Quartet/) <span role="img" aria-label="external link">↗</span>
 
 ### J {#letter-j}
 
