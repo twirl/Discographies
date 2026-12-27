@@ -48,6 +48,7 @@ Entries marked ↗ open in the [Youngrok LEE companion archive](https://youngrok
 ### H {#letter-h}
 
 - [Ernst Haefliger](https://youngrokleesmusicpages.github.io/discographies/Ernst%20Haefliger/) <span role="img" aria-label="external link">↗</span>
+- [Hans Hotter](https://youngrokleesmusicpages.github.io/discographies/Hans%20Hotter/) <span role="img" aria-label="external link">↗</span>
 - [Hungarian String Quartet](https://youngrokleesmusicpages.github.io/discographies/Hungarian%20String%20Quartet/) <span role="img" aria-label="external link">↗</span>
 
 ### J {#letter-j}
@@ -155,6 +156,7 @@ Maintained external discographies and selected print references.
 - Jascha Heifetz — [Jascha Heifetz archive, recording sessions and radio broadcasts](https://jaschaheifetz.com/about/concerts/)
 - Myra Hess — [Classical Pianists recording and concert chronology](https://classical-pianists.net/vii-b/myra-hess/chronology/)
 - Josef Hofmann — [Classical Pianists](https://classical-pianists.net/vii-b/josef-hofmann/chronology/)
+- Hans Hotter — [Operadis, opera recordings](https://operadis.com/CLSIHOTT/)
 
 ### I {#known-i}
 
